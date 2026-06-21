@@ -1,0 +1,10 @@
+[project]
+name = "sqlite-backup-keeper"
+version = "0.1.0"
+description = "Snapshot a live SQLite database through the backup API and verify integrity."
+requires-python = ">=3.10"
+authors = [{ name = "Haruto Ng" }]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
